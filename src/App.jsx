@@ -27,7 +27,7 @@ export default function TelegramLaunchPresentationSite() {
 
   const stats = [
     { value: '$2K / мес', label: 'при базе всего 700 подписчиков' },
-    { value: '7 дней', label: 'до первого платного канала' },
+    { value: '10 дней', label: 'до первого платного канала' },
     { value: '85%', label: 'автоматизации процессов' },
   ];
 
